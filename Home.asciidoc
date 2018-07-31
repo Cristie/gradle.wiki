@@ -1,1 +1,1 @@
-Welcome to the gradle wiki!
+Welcome to the https://github.com/Cristie/gradle[gradle] Wiki.
